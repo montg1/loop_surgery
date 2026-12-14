@@ -1,0 +1,25 @@
+{
+ "model": "Qwen/Qwen3.5-0.8B-Base",
+ "data": "data/train.jsonl",
+ "eval_data": "data/eval140.jsonl",
+ "out": "runs/c_loop3",
+ "K": 3,
+ "span": [
+  8,
+  16
+ ],
+ "gate_init": 0.0,
+ "rank": 16,
+ "lr": 0.0002,
+ "gate_lr": 0.001,
+ "micro_bs": 8,
+ "grad_accum": 2,
+ "max_len": 2048,
+ "steps": 0,
+ "eval_every": 200,
+ "max_rows": 0,
+ "seed": 0,
+ "steps_run": 1402,
+ "lora_params": 10822656,
+ "minutes": 48.3
+}

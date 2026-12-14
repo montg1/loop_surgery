@@ -1,0 +1,21 @@
+{
+ "tag": "base_g1",
+ "passes": 1,
+ "ms_per_token": 48.76,
+ "prefill_ms": 85.1,
+ "CTIBench-MCQ-250": {
+  "n": 250,
+  "acc": 38.4,
+  "partial": 38.4
+ },
+ "CyberMetric-500": {
+  "n": 500,
+  "acc": 72.8,
+  "partial": 72.8
+ },
+ "minutes": 3.0,
+ "gate_abs_mean": [
+  1.0,
+  1.0
+ ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+# LoRA adapters (41 MB each): Phase 1 copies stay in runs/*/ locally, pointer-chasing adapters on the A30
+*.safetensors
+# third-party downloads (see README "ข้อมูล") and large training sets rebuilt by `python tasks.py build|gsm8k|hop`
+data/raw/
+data/train.jsonl
+data/gsm8k_train.jsonl
+data/hop_train.jsonl

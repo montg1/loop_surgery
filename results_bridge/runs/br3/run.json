@@ -1,0 +1,30 @@
+{
+ "model": "Qwen/Qwen3.5-0.8B-Base",
+ "data": "data/gsm8k_train.jsonl",
+ "eval_data": "data/gsm8k_dev200.jsonl",
+ "out": "runs/br3",
+ "K": 3,
+ "span": [
+  8,
+  16
+ ],
+ "gate_init": 0.0,
+ "rank": 16,
+ "lr": 0.0002,
+ "gate_lr": 0.001,
+ "micro_bs": 8,
+ "grad_accum": 2,
+ "max_len": 2048,
+ "steps": 0,
+ "eval_every": 200,
+ "max_rows": 0,
+ "seed": 0,
+ "bridge": true,
+ "twin": false,
+ "bridge_rank": 64,
+ "max_passes": 4,
+ "t2_prob": 0.35,
+ "steps_run": 466,
+ "lora_params": 0,
+ "minutes": 23.2
+}

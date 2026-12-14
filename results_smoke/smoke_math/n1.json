@@ -1,0 +1,16 @@
+{
+ "tag": "smoke_math",
+ "passes": 1,
+ "ms_per_token": 27.91,
+ "prefill_ms": 49.0,
+ "GSM8K-250": {
+  "n": 6,
+  "acc": 66.7,
+  "partial": 66.7
+ },
+ "minutes": 1.7,
+ "gate_abs_mean": [
+  1.0,
+  1.0
+ ]
+}

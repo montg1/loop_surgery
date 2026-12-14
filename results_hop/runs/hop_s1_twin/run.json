@@ -1,0 +1,30 @@
+{
+ "model": "Qwen/Qwen3.5-0.8B-Base",
+ "data": "data/hop_train.jsonl",
+ "eval_data": "data/hop_dev.jsonl",
+ "out": "runs/hop_s1_twin",
+ "K": 1,
+ "span": [
+  8,
+  16
+ ],
+ "gate_init": 0.0,
+ "rank": 16,
+ "lr": 0.0002,
+ "gate_lr": 0.001,
+ "micro_bs": 8,
+ "grad_accum": 2,
+ "max_len": 2048,
+ "steps": 0,
+ "eval_every": 200,
+ "max_rows": 0,
+ "seed": 1,
+ "bridge": false,
+ "twin": false,
+ "bridge_rank": 64,
+ "max_passes": 4,
+ "t2_prob": 0.35,
+ "steps_run": 2000,
+ "lora_params": 10822656,
+ "minutes": 27.2
+}

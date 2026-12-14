@@ -1,0 +1,62 @@
+{
+ "tag": "c_loop3",
+ "passes": 1,
+ "ms_per_token": 53.04,
+ "prefill_ms": 69.8,
+ "CTIBench-CVE2CWE-100": {
+  "n": 100,
+  "acc": 57.0,
+  "partial": 57.0
+ },
+ "CTIBench-MCQ-250": {
+  "n": 250,
+  "acc": 72.8,
+  "partial": 72.8
+ },
+ "CyberMetric-500": {
+  "n": 500,
+  "acc": 80.0,
+  "partial": 80.0
+ },
+ "eval140": {
+  "n": 140,
+  "acc": 67.1,
+  "partial": 81.2,
+  "by_cat": {
+   "code_review": 54.3,
+   "incident_timeline": 14.3,
+   "log_triage": 100.0,
+   "vuln_impact": 100.0
+  },
+  "by_d": {
+   "1": 71.4,
+   "2": 64.3,
+   "3": 67.9,
+   "4": 67.9,
+   "5": 64.3
+  }
+ },
+ "eval_ext600": {
+  "n": 600,
+  "acc": 70.7,
+  "partial": 84.2,
+  "by_cat": {
+   "code_review": 62.7,
+   "incident_timeline": 22.7,
+   "log_triage": 97.3,
+   "vuln_impact": 100.0
+  },
+  "by_d": {
+   "1": 84.2,
+   "2": 75.0,
+   "3": 65.8,
+   "4": 64.2,
+   "5": 64.2
+  }
+ },
+ "minutes": 14.5,
+ "gate_abs_mean": [
+  0.017,
+  0.017
+ ]
+}
